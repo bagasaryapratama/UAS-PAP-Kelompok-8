@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar menu dan harga Rumah Makan Karunia Jaya: nasi dengan lauk, lauk per potong, dan paket nasi box.">
+  <meta name="theme-color" content="#14285e">
+  <title>Rumah Makan Karunia Jaya — Beranda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html" aria-label="Rumah Makan Karunia Jaya — Beranda">
+        <img src="assets/logo-karunia-jaya.png" alt="" width="1704" height="996">
+        <span class="brand-text"><strong>Karunia Jaya</strong><small>Rumah Makan Padang</small></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="active" aria-current="page" href="index.html">Beranda</a>
+
+        <div class="nav-item">
+          <a href="index.html#menu" aria-haspopup="true">Menu<span class="caret" aria-hidden="true"></span></a>
+          <ul class="dropdown" data-menu-dropdown>
+            <li><a href="index.html#nasi-lauk">Nasi + Lauk</a></li>
+            <li><a href="index.html#lauk">Lauk Per Potong</a></li>
+            <li><a href="index.html#nasi-box">Paket Nasi Box</a></li>
+            <li><a href="index.html#tambahan">Tambahan Box</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-item">
+          <a href="contact.html" aria-haspopup="true">Kontak<span class="caret" aria-hidden="true"></span></a>
+          <ul class="dropdown dropdown-right">
+            <li><a href="https://wa.me/6281282367503" target="_blank" rel="noopener">WhatsApp 1</a></li>
+            <li><a href="https://wa.me/6281236262797" target="_blank" rel="noopener">WhatsApp 2</a></li>
+            <li><a href="https://www.instagram.com/rumahmakan.karuniajaya/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=karuniajaya@gmail.com&amp;su=Pertanyaan%20Rumah%20Makan%20Karunia%20Jaya" target="_blank" rel="noopener">Email</a></li>
+          </ul>
+        </div>
+
+      </nav>
+
+      <button type="button" class="cart-btn" data-open-cart aria-haspopup="dialog" aria-label="Buka keranjang pesanan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="cart-btn-label">Keranjang</span>
+        <span class="cart-badge" data-cart-count hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="konten" class="container">
+
+    <section class="hero" aria-labelledby="judul-hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Rumah Makan Padang</p>
+          <h1 id="judul-hero">Nikmati masakan Padang <em>rasa rumahan</em></h1>
+          <p class="hero-lead">Aneka nasi padang, lauk pilihan, dan paket nasi box dengan cita rasa khas untuk makan sendiri maupun bersama.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#menu">Lihat Menu &amp; Pesan</a>
+            <button type="button" class="btn btn-ghost" data-open-cart>Buka Keranjang →</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="logo-card">
+            <img src="assets/logo-karunia-jaya.png" alt="Logo Rumah Makan Karunia Jaya" width="1704" height="996">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judul-kategori">
+      <div class="section-head reveal">
+        <p class="kicker">Pilihan Menu</p>
+        <h2 id="judul-kategori">Mau makan seperti apa hari ini?</h2>
+        <p>Pilih kategori di bawah untuk langsung menuju daftar menunya.</p>
+      </div>
+      <div class="category-grid" id="category-grid"><p class="menu-loading">Memuat kategori…</p></div>
+    </section>
+
+    <section class="section layout" id="menu" aria-labelledby="judul-menu">
+      <div class="panel reveal">
+        <div class="panel-heading">
+          <div>
+            <p class="kicker">Menu &amp; Pesan</p>
+            <h2 id="judul-menu">Daftar Menu &amp; Harga</h2>
+          </div>
+          <span class="price-note">Cari menu, tekan “+ Tambah”, lalu kirim pesanan lewat keranjang.</span>
+        </div>
+
+        <div class="menu-tools">
+          <div class="menu-search" role="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <label class="sr-only" for="menu-search">Cari menu</label>
+            <input type="search" id="menu-search" placeholder="Cari menu, mis. rendang atau ikan" autocomplete="off" enterkeyhint="search">
+            <button type="button" class="menu-search-clear" data-clear-search aria-label="Hapus pencarian" hidden>✕</button>
+          </div>
+          <p id="menu-count" class="menu-count" aria-live="polite"></p>
+        </div>
+
+        <div id="menu-list" class="menu-list"><p class="menu-loading">Memuat daftar menu…</p></div>
+        <noscript><p class="menu-loading">Aktifkan JavaScript untuk melihat daftar menu dan memesan, atau hubungi kami lewat halaman Kontak.</p></noscript>
+      </div>
+
+      <aside class="sidebar" aria-label="Informasi tambahan">
+        <div class="panel info-card reveal">
+          <p class="kicker">Info</p>
+          <h2>Jenis Menu</h2>
+          <ol class="info-list" id="info-list"></ol>
+        </div>
+
+        <div class="panel board-card reveal">
+          <a class="board-link" href="assets/menu-rumah-makan.png" target="_blank" rel="noopener" aria-label="Buka foto papan menu ukuran penuh">
+            <img src="assets/menu-detail.png" alt="Foto papan daftar menu Rumah Makan Karunia Jaya" width="620" height="780" loading="lazy">
+          </a>
+          <div class="board-body">
+            <h2>Papan Menu Asli</h2>
+            <p>Klik foto untuk melihat papan menu ukuran penuh.</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section duo" aria-label="Galeri dan lokasi">
+      <div class="panel reveal">
+        <p class="kicker">Galeri</p>
+        <h2>Masakan Padang</h2>
+        <div class="gallery-grid">
+          <figure><img src="assets/galeri-rendang.jpg" alt="Rendang khas Padang" width="400" height="400" loading="lazy"><figcaption>Rendang</figcaption></figure>
+          <figure><img src="assets/galeri-ayam-pop.jpg" alt="Ayam pop khas Minangkabau" width="400" height="400" loading="lazy"><figcaption>Ayam Pop</figcaption></figure>
+          <figure><img src="assets/galeri-gulai-ikan.jpg" alt="Gulai ikan berbumbu" width="400" height="400" loading="lazy"><figcaption>Gulai Ikan</figcaption></figure>
+          <figure><img src="assets/galeri-telur-balado.jpg" alt="Telur balado khas Minangkabau" width="400" height="400" loading="lazy"><figcaption>Telur Balado</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="panel reveal">
+        <p class="kicker">Peta</p>
+        <h2>Lokasi</h2>
+        <div class="map-frame">
+          <iframe title="Peta Rumah Makan Karunia Jaya" src="https://www.google.com/maps?q=Rumah+Makan+Karunia+Jaya+Indonesia&amp;output=embed" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="cta-strip reveal">
+        <div>
+          <p class="kicker">Pesan</p>
+          <h2>Siap pilih menu favoritmu?</h2>
+          <p>Tambahkan menu ke keranjang, lalu isi nama, nomor telepon, dan catatan pesanan. Semuanya bisa dilakukan di halaman ini.</p>
+        </div>
+        <button type="button" class="btn btn-gold" data-open-cart>Buka Keranjang →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo-karunia-jaya.png" alt="Logo Rumah Makan Karunia Jaya" width="1704" height="996" loading="lazy">
+          <p>Aneka nasi padang, lauk pilihan, dan paket nasi box dengan cita rasa khas untuk makan sendiri maupun bersama.</p>
+        </div>
+        <div>
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="index.html#menu">Menu &amp; Pesan</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Hubungi Kami</h3>
+          <ul>
+            <li><a href="https://wa.me/6281282367503" target="_blank" rel="noopener">WhatsApp 081282367503</a></li>
+            <li><a href="https://wa.me/6281236262797" target="_blank" rel="noopener">WhatsApp 081236262797</a></li>
+            <li><a href="https://www.instagram.com/rumahmakan.karuniajaya/" target="_blank" rel="noopener">@rumahmakan.karuniajaya</a></li>
+            <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=karuniajaya@gmail.com&amp;su=Pertanyaan%20Rumah%20Makan%20Karunia%20Jaya" target="_blank" rel="noopener">karuniajaya@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Rumah Makan Karunia Jaya</span>
+        <span>Masakan Padang • Rasa rumahan</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

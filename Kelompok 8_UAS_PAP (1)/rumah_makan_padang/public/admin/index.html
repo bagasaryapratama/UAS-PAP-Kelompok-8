@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14285e">
+<title>Dashboard Admin — Rumah Makan Karunia Jaya</title>
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<aside class="side" id="side">
+  <a class="logo" href="#overview"><img src="../assets/logo-karunia-jaya.png" alt="Karunia Jaya"><span>Dashboard Admin</span></a>
+  <nav id="nav"></nav>
+</aside>
+<div class="main">
+  <header class="top"><button class="burger" data-a="toggleSide" aria-label="Buka menu"><i></i><i></i><i></i></button><div><h1 id="title"></h1><p id="date"></p></div><button class="btn red" data-a="newOrder">+ Pesanan baru</button></header>
+  <main id="view"></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="../menu-defaults.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
